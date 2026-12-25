@@ -25,7 +25,7 @@ Everything is picked inside Sleepware and downloaded by itself. There is nothing
 
 ### Weapons
 
-The Evil Sahur AK goes on the AK-74 of CW 2.0 and the AK-47 of M9K. The others go on CW 2.0.
+The Evil Sahur AK goes on the AK-74 of CW 2.0 and the AK-47 of M9K. The bat replaces the crowbar, the knives and the fists. The others go on CW 2.0.
 
 | Weapon | Model | Size | File |
 |---|---|---|---|
@@ -39,6 +39,7 @@ The Evil Sahur AK goes on the AK-74 of CW 2.0 and the AK-47 of M9K. The others g
 | VSS | Bleu | 22 MB | `gmod/weapons/vss/bleu.gma` |
 | VSS | Rouge | 20 MB | `gmod/weapons/vss/rouge.gma` |
 | AK | Evil Sahur | 13 MB | `gmod/weapons/evil-ak/evil-ak.gma` |
+| Bat | Tung Sahur | 9 MB | `gmod/weapons/tung-bat/tung-bat.gma` |
 
 ### Emotes
 
@@ -56,6 +57,13 @@ The Evil Sahur AK goes on the AK-74 of CW 2.0 and the AK-47 of M9K. The others g
 
 Evil Tung Sahur, compiled with the tools of the game, with two animations (`idle`, `roar`).
 Copy what is inside `game` to `game/csgo_addons/<addon>`, and what is inside `content` to `content/csgo_addons/<addon>`.
+
+### Tung Sahur bat
+
+A wooden bat that takes the place of a knife. There is one file for each knife, so that the bat follows its animations.
+Copy `cs2/game` into `Counter-Strike Global Offensive`.
+
+Path to use: `weapons/sleepware/bat/bat_<knife>.vmdl`, where `<knife>` is one of: `bayonet`, `bowie`, `canis`, `cord`, `css`, `default_ct`, `default_t`, `falchion`, `flip`, `gut`, `kukri`, `m9`, `navaja`, `outdoor`, `skeleton`, `stiletto`, `tactical`, `ursus`.
 
 ### Player models by nozb1
 

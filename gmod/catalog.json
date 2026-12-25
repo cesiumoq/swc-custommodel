@@ -112,6 +112,17 @@
       "preview": "gmod/weapons/evil-ak/evil-ak.jpg",
       "size": 12638521,
       "sha256": "25eedf725d9a5bec3571736effa358b7c05cd5d91d7893689fe7540b0a85e3d5"
+    },
+    {
+      "id": 13,
+      "weapon": "Bat",
+      "name": "Tung Sahur",
+      "file": "gmod/weapons/tung-bat/tung-bat.gma",
+      "preview": "gmod/weapons/tung-bat/tung-bat.jpg",
+      "size": 8720316,
+      "sha256": "fcd56659ddb3f0bf2e3a027b72347f54135bdc4f4f5d553062666cefc4817b83",
+      "model": "models/sleepware/bat.mdl",
+      "replaces": "crowbar, knives and fists"
     }
   ],
   "players": [

@@ -1,0 +1,11 @@
+// made by source2.py
+Layer0
+{
+	shader "csgo_complex.vfx"
+	g_flModelTintAmount "1.000"
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	TextureColor "models/sleepware/evil_sahur/evil_sahur_color.png"
+	TextureNormal "models/sleepware/evil_sahur/evil_sahur_normal.png"
+	TextureRoughness "models/sleepware/evil_sahur/evil_sahur_rough.png"
+	TextureAmbientOcclusion "materials/default/default_ao.tga"
+}

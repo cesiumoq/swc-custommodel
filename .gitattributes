@@ -1,0 +1,6 @@
+*.gma binary
+*.jpg binary
+*.png binary
+*.fbx binary
+*_c binary
+*.json text eol=lf

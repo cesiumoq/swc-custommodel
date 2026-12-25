@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "weapons": [
+    {
+      "id": 1,
+      "weapon": "AK74",
+      "name": "Unicorn",
+      "file": "gmod/weapons/ak74/unicorn.gma",
+      "preview": "gmod/weapons/ak74/unicorn.jpg",
+      "size": 23129247,
+      "sha256": "c3d692595b067c99e2035015ddc59e065a6c63f859d7091698276702eba79af7",
+      "model": "models/sleepware/g1.mdl",
+      "replaces": "models/cw2/rifles/ak74.mdl"
+    },
+    {
+      "id": 2,
+      "weapon": "AR15",
+      "name": "Couteau",
+      "file": "gmod/weapons/ar15/couteau.gma",
+      "preview": "gmod/weapons/ar15/couteau.jpg",
+      "size": 17808243,
+      "sha256": "cf303aaf3101a395c13eb20ba37456f920381bf1a1df677de35422173c3eda57",
+      "model": "models/sleepware/g2.mdl",
+      "replaces": "models/cw2/rifles/ar15.mdl"
+    },
+    {
+      "id": 3,
+      "weapon": "AR15",
+      "name": "Demon",
+      "file": "gmod/weapons/ar15/demon.gma",
+      "preview": "gmod/weapons/ar15/demon.jpg",
+      "size": 66473418,
+      "sha256": "61d3bb94b9963cabf5d4fc086bf0e3ebc45718c424ff296383b393c33de8d3a6",
+      "model": "models/sleepware/g3.mdl",
+      "replaces": "models/cw2/rifles/ar15.mdl"
+    },
+    {
+      "id": 4,
+      "weapon": "FAMAS",
+      "name": "Dracula",
+      "file": "gmod/weapons/famas/dracula.gma",
+      "preview": "gmod/weapons/famas/dracula.jpg",
+      "size": 28208702,
+      "sha256": "20477a5c87b60200cf721dd730b29fedf5895c3ad05138f93f2d363ce09e4ff8",
+      "model": "models/sleepware/g4.mdl",
+      "replaces": "models/cw2/rifles/v_famasg2.mdl"
+    },
+    {
+      "id": 5,
+      "weapon": "G36C",
+      "name": "Glitch",
+      "file": "gmod/weapons/g36c/glitch.gma",
+      "preview": "gmod/weapons/g36c/glitch.jpg",
+      "size": 6730163,
+      "sha256": "23ac9f174b24d520a581528885d2717a240e208fd9d583c17558192f67d29f7b",
+      "model": "models/sleepware/g5.mdl",
+      "replaces": "models/cw2/rifles/g36c.mdl"
+    },
+    {
+      "id": 6,
+      "weapon": "M82",
+      "name": "Futuriste",
+      "file": "gmod/weapons/m82/futuriste.gma",
+      "preview": "gmod/weapons/m82/futuriste.jpg",
+      "size": 55615602,
+      "sha256": "0a251402094377502e1b0502c7144e9c0eb5a6b4d2a741941bdbace2fc44d41b",
+      "model": "models/sleepware/g6.mdl",
+      "replaces": "models/khrcw2/v_cjs_bf4_m82a3.mdl"
+    },
+    {
+      "id": 7,
+      "weapon": "M82",
+      "name": "Redline",
+      "file": "gmod/weapons/m82/redline.gma",
+      "preview": "gmod/weapons/m82/redline.jpg",
+      "size": 6210260,
+      "sha256": "cd96448dbb11b3c94203128f6640d1f1d578b71a4fdebdcd803f4ec271dbd4d1",
+      "model": "models/sleepware/g7.mdl",
+      "replaces": "models/khrcw2/v_cjs_bf4_m82a3.mdl"
+    },
+    {
+      "id": 8,
+      "weapon": "VSS",
+      "name": "Bleu",
+      "file": "gmod/weapons/vss/bleu.gma",
+      "preview": "gmod/weapons/vss/bleu.jpg",
+      "size": 22288928,
+      "sha256": "8b50a40ce4eb4ddb4b46ef2bb0fa292b59489d51f375d9bd130f4a0da704266e",
+      "model": "models/sleepware/g8.mdl",
+      "replaces": "models/cw2/rifles/vss.mdl"
+    },
+    {
+      "id": 9,
+      "weapon": "VSS",
+      "name": "Rouge",
+      "file": "gmod/weapons/vss/rouge.gma",
+      "preview": "gmod/weapons/vss/rouge.jpg",
+      "size": 20191816,
+      "sha256": "7f9fb3a0bf639cdbdea8f24cc4efee4e18c31165e14d2a58ce992db131774523",
+      "model": "models/sleepware/g9.mdl",
+      "replaces": "models/cw2/rifles/vss.mdl"
+    },
+    {
+      "id": 10,
+      "weapon": "AK",
+      "name": "Evil Sahur",
+      "model": "models/sleepware/evil_ak_cw.mdl",
+      "model_m9k": "models/sleepware/evil_ak_m9k.mdl",
+      "replaces": "models/cw2/rifles/ak74.mdl",
+      "replaces_m9k": "models/weapons/v_dot_ak47.mdl",
+      "file": "gmod/weapons/evil-ak/evil-ak.gma",
+      "preview": "gmod/weapons/evil-ak/evil-ak.jpg",
+      "size": 12638521,
+      "sha256": "25eedf725d9a5bec3571736effa358b7c05cd5d91d7893689fe7540b0a85e3d5"
+    }
+  ],
+  "players": [
+    {
+      "id": "evil-sahur",
+      "name": "Evil Tung Sahur",
+      "model": "models/sleepware/evil_sahur.mdl",
+      "hands": "models/sleepware/evil_sahur_arms.mdl",
+      "file": "gmod/players/evil-sahur/evil-sahur.gma",
+      "preview": "gmod/players/evil-sahur/evil-sahur.jpg",
+      "size": 11146280,
+      "sha256": "707d176bd4af943e0041146f3dc83e171f58ee1c10802ab17d1ad84655911d74"
+    }
+  ]
+}

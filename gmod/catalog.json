@@ -119,8 +119,8 @@
       "name": "Tung Sahur",
       "file": "gmod/weapons/tung-bat/tung-bat.gma",
       "preview": "gmod/weapons/tung-bat/tung-bat.jpg",
-      "size": 8720316,
-      "sha256": "fcd56659ddb3f0bf2e3a027b72347f54135bdc4f4f5d553062666cefc4817b83",
+      "size": 8720024,
+      "sha256": "626a90dab758fd014bc6eedfc32c8a61dc67ae928145715a4ca42ffd69a1185f",
       "model": "models/sleepware/bat.mdl",
       "replaces": "crowbar, knives and fists"
     }

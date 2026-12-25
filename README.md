@@ -11,7 +11,7 @@ One folder per game, then per type, then per item:
       players/<model>/
         game/                 compiled files
         content/              files to open in the tools of the game
-      game/csgo/              compiled models by nozb1 and their materials, same paths as in the game
+      game/csgo/              compiled models by nozb1 and Otakku with their materials, same paths as in the game
 
 ## Garry's Mod
 
@@ -95,12 +95,17 @@ Path to use in a plugin or a config: `characters/models/nozb1/<folder>/<model>.v
 | Trollface | `characters/models/nozb1/trollface_player_model/` |
 | Tung Shakur | `characters/models/nozb1/tung_shakur_player_model/` |
 
-### Recommended player models
+### Player models by Otakku
 
-These are not hosted here: get them from their author.
-
-**Otakku**: Frieza, Vegeta.
+Made by **Otakku**, and shared here with his permission. All credit goes to him.
 [Steam](https://steamcommunity.com/id/Vmrekin/)
+
+Same installation: copy `cs2/game` into `Counter-Strike Global Offensive`.
+
+| Model | Folder |
+|---|---|
+| Frieza | `characters/models/otakku/frieza_playermodel/` |
+| Vegeta | `characters/models/otakku/vegeta_ssj_envolved/` |
 
 ## Adding a model
 

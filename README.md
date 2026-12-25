@@ -11,7 +11,7 @@ One folder per game, then per type, then per item:
       players/<model>/
         game/                 compiled files
         content/              files to open in the tools of the game
-      <model>_player_model/   compiled models by nozb1
+      game/csgo/              compiled models by nozb1 and their materials, same paths as in the game
 
 ## Garry's Mod
 
@@ -62,34 +62,38 @@ Copy what is inside `game` to `game/csgo_addons/<addon>`, and what is inside `co
 All the models of this table are made by **nozb1**, and shared here with his permission. All credit goes to him.
 [Discord](https://discord.gg/Z8k6MzD4ZH) | [Steam](https://steamcommunity.com/id/nozb1/)
 
-Copy the folder of a model to `game/csgo/characters/models/nozb1/`. The path must stay the same, the files refer to it.
+The folders are the ones of the game: copy `cs2/game` into `Counter-Strike Global Offensive`.
+The paths must stay the same, the files refer to them. To take only one model, copy its folder from
+`game/csgo/characters/models/nozb1/`, and `game/csgo/materials` too.
+
+Path to use in a plugin or a config: `characters/models/nozb1/<folder>/<model>.vmdl`, without the `_c` of the file.
 
 | Model | Folder |
 |---|---|
-| Bombardino | `cs2/bombardino_player_model/` |
-| Buzz | `cs2/buzz_player_model/` |
-| Cheburashka | `cs2/cheburashka_player_model/` |
-| Chibi Raphael | `cs2/chibi_raphael_player_model/` |
-| Franklin | `cs2/franklin_player_model/` |
-| Jeffrey Epstein | `cs2/jeffrey_epstein_player_model/` |
-| Kermit | `cs2/kermit_player_model/` |
-| Kuzya | `cs2/kuzya_player_model/` |
-| Lada 2107 | `cs2/lada2107_player_model/` |
-| LEGO pack (Batman, Darth Vader, Skeleton) | `cs2/lego_pack_player_model/` |
-| Madagascar Monkey | `cs2/madagascar_monkey_player_model/` |
-| McLown | `cs2/mclown_player_model/` |
-| Patrick | `cs2/patrik_player_model/` |
-| Putin | `cs2/putin_player_model/` |
-| Roblox | `cs2/roblox9_player_model/` |
-| Skeletons | `cs2/skeletons_player_model/` |
-| Sleepy Mita | `cs2/sleepy_mita_player_model/` |
-| SpongeBob | `cs2/spongebob_player_model/` |
-| Squidward | `cs2/squidward_player_model/` |
-| T-34 | `cs2/t34_player_model/` |
-| Tralalero | `cs2/tralalero_player_model/` |
-| T-Rex | `cs2/trex_noun_player_model/` |
-| Trollface | `cs2/trollface_player_model/` |
-| Tung Shakur | `cs2/tung_shakur_player_model/` |
+| Bombardino | `characters/models/nozb1/bombardino_player_model/` |
+| Buzz | `characters/models/nozb1/buzz_player_model/` |
+| Cheburashka | `characters/models/nozb1/cheburashka_player_model/` |
+| Chibi Raphael | `characters/models/nozb1/chibi_raphael_player_model/` |
+| Franklin | `characters/models/nozb1/franklin_player_model/` |
+| Jeffrey Epstein | `characters/models/nozb1/jeffrey_epstein_player_model/` |
+| Kermit | `characters/models/nozb1/kermit_player_model/` |
+| Kuzya | `characters/models/nozb1/kuzya_player_model/` |
+| Lada 2107 | `characters/models/nozb1/lada2107_player_model/` |
+| LEGO pack (Batman, Darth Vader, Skeleton) | `characters/models/nozb1/lego_pack_player_model/` |
+| Madagascar Monkey | `characters/models/nozb1/madagascar_monkey_player_model/` |
+| McLown | `characters/models/nozb1/mclown_player_model/` |
+| Patrick | `characters/models/nozb1/patrik_player_model/` |
+| Putin | `characters/models/nozb1/putin_player_model/` |
+| Roblox | `characters/models/nozb1/roblox9_player_model/` |
+| Skeletons | `characters/models/nozb1/skeletons_player_model/` |
+| Sleepy Mita | `characters/models/nozb1/sleepy_mita_player_model/` |
+| SpongeBob | `characters/models/nozb1/spongebob_player_model/` |
+| Squidward | `characters/models/nozb1/squidward_player_model/` |
+| T-34 | `characters/models/nozb1/t34_player_model/` |
+| Tralalero | `characters/models/nozb1/tralalero_player_model/` |
+| T-Rex | `characters/models/nozb1/trex_noun_player_model/` |
+| Trollface | `characters/models/nozb1/trollface_player_model/` |
+| Tung Shakur | `characters/models/nozb1/tung_shakur_player_model/` |
 
 ### Recommended player models
 

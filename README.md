@@ -11,7 +11,7 @@ One folder per game, then per type, then per item:
       players/<model>/
         game/                 compiled files
         content/              files to open in the tools of the game
-      game/csgo/              compiled models by nozb1 and Otakku with their materials, same paths as in the game
+      game/csgo/              compiled models by nozb1, Otakku and Sleepware with their materials, same paths as in the game
 
 ## Garry's Mod
 
@@ -104,6 +104,12 @@ Same installation: copy `cs2/game` into `Counter-Strike Global Offensive`.
 |---|---|
 | Frieza | `characters/models/otakku/frieza_playermodel/` |
 | Vegeta | `characters/models/otakku/vegeta_ssj_envolved/` |
+
+Evil Sahur, fitted to the skeleton of the game: it walks, aims and holds the weapons like an agent, with its own arms in first person.
+
+| Model | Folder |
+|---|---|
+| Evil Sahur | `characters/models/sleepware/evil_sahur/` |
 
 ## Adding a model
 

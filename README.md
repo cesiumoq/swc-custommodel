@@ -65,11 +65,6 @@ Copy `cs2/game` into `Counter-Strike Global Offensive`.
 
 Path to use: `weapons/sleepware/bat/bat_<knife>.vmdl`, where `<knife>` is one of: `bayonet`, `bowie`, `canis`, `cord`, `css`, `default_ct`, `default_t`, `falchion`, `flip`, `gut`, `kukri`, `m9`, `navaja`, `outdoor`, `skeleton`, `stiletto`, `tactical`, `ursus`.
 
-### Player models by nozb1
-
-All the models of this table are made by **nozb1**, and shared here with his permission. All credit goes to him.
-[Discord](https://discord.gg/Z8k6MzD4ZH) | [Steam](https://steamcommunity.com/id/nozb1/)
-
 The folders are the ones of the game: copy `cs2/game` into `Counter-Strike Global Offensive`.
 The paths must stay the same, the files refer to them. To take only one model, copy its folder from
 `game/csgo/characters/models/nozb1/`, and `game/csgo/materials` too.
@@ -102,11 +97,6 @@ Path to use in a plugin or a config: `characters/models/nozb1/<folder>/<model>.v
 | T-Rex | `characters/models/nozb1/trex_noun_player_model/` |
 | Trollface | `characters/models/nozb1/trollface_player_model/` |
 | Tung Shakur | `characters/models/nozb1/tung_shakur_player_model/` |
-
-### Player models by Otakku
-
-Made by **Otakku**, and shared here with his permission. All credit goes to him.
-[Steam](https://steamcommunity.com/id/Vmrekin/)
 
 Same installation: copy `cs2/game` into `Counter-Strike Global Offensive`.
 
